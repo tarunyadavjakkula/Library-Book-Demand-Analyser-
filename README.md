@@ -4,12 +4,15 @@ A powerful, agentic AI automation built with **AgentKit Studio** to analyze libr
 
 ## 🚀 Overview
 
-This project uses the **Gemma:2b** local model and a specialized Python tool to process library records from a CSV file. It automatically generates a comprehensive markdown report with borrow frequencies, popularity rankings, and actionable recommendations for librarians.
+This project features a **General-Purpose Agentic AI** built with **AgentKit Studio**. While currently configured for library analysis, the core engine is a **versatile tool-user** capable of performing virtually any data processing, file management, or reporting task by leveraging a library of over 90+ built-in tools.
+
+Using the **Gemma:2b** local model, the agent can autonomously plan, reason, and execute multi-step workflows to achieve complex goals.
 
 ## ✨ Features
 
 - **Automated Analysis**: Replaces manual data processing with a single AI-driven command.
 - **Dynamic Updates**: Analyzes the latest data from `library_data.csv` every time it runs.
+- **Versatile Intelligence**: The agent can be repurposed for any task (like email drafting, code generation, or PDF analysis) by providing different tools and goals.
 - **Professional Reporting**: Generates a clean markdown report in the `output/` directory.
 - **Localized Content**: Optimized for analyzing diverse book datasets, including international and Indian titles.
 
