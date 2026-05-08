@@ -1,6 +1,8 @@
-# 📚 Library Book Demand Analyser
+# 🤖 AgentKit: General-Purpose AI Automation Framework
 
-A powerful, agentic AI automation built with **AgentKit Studio** to analyze library book borrow patterns and identify high-demand vs. underused titles.
+This project is a powerful **Agentic AI Framework** designed to perform any kind of automation task using a library of specialized tools. 
+
+The **Library Book Demand Analyser** is a featured automation built within this framework to demonstrate its data processing and reporting capabilities.
 
 ## 🚀 Overview
 
