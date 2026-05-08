@@ -1,1 +1,49 @@
-# Library-Book-Demand-Analyser-
+# 📚 Library Book Demand Analyser
+
+A powerful, agentic AI automation built with **AgentKit Studio** to analyze library book borrow patterns and identify high-demand vs. underused titles.
+
+## 🚀 Overview
+
+This project uses the **Gemma:2b** local model and a specialized Python tool to process library records from a CSV file. It automatically generates a comprehensive markdown report with borrow frequencies, popularity rankings, and actionable recommendations for librarians.
+
+## ✨ Features
+
+- **Automated Analysis**: Replaces manual data processing with a single AI-driven command.
+- **Dynamic Updates**: Analyzes the latest data from `library_data.csv` every time it runs.
+- **Professional Reporting**: Generates a clean markdown report in the `output/` directory.
+- **Localized Content**: Optimized for analyzing diverse book datasets, including international and Indian titles.
+
+## 🛠️ Project Structure
+
+- `agentkit.py`: The core Agent framework.
+- `tools.py`: Contains the specialized `analyze_library_demand` tool.
+- `library_run.py`: A standalone runner script for the automation.
+- `api.py`: Backend server for the AgentKit Studio UI.
+- `input/library_data.csv`: The source dataset for book records.
+- `output/library_demand_report.md`: The generated output report.
+
+## 🏃 Getting Started
+
+### 1. Prerequisites
+- [Ollama](https://ollama.com/) installed and running.
+- Gemma 2B model pulled: `ollama pull gemma:2b`
+
+### 2. Run with Script
+```bash
+python library_run.py
+```
+
+### 3. Run with AgentKit Studio UI
+1. Start the server:
+   ```bash
+   python api.py
+   ```
+2. Open [http://127.0.0.1:8000](http://127.0.0.1:8000)
+3. Select the **Library Book Demand Analyzer** automation and click **Run**.
+
+## 📝 License
+
+Distributed under the MIT License. See `LICENSE` for more information.
+
+---
+Built by Tarun Yadav Jakkula for the AgentKit Hackathon.
