@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.agentkit/runs/
+.agentkit/logs/
+.DS_Store
+.env
+*.sqlite3
+output/
+input/

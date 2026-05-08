@@ -1,0 +1,19 @@
+{
+  "id": "library-demand-analyzer",
+  "name": "Library Book Demand Analyzer",
+  "type": "agent",
+  "model": "gemma:2b",
+  "goal": "Analyze library issue/return records to identify popular or underused books.",
+  "task": "Use the analyze_library_demand tool to process ./input/library_data.csv and generate a report at ./output/library_demand_report.md.",
+  "tools": [
+    "analyze_library_demand"
+  ],
+  "max_steps": 12,
+  "safe_mode": true,
+  "temperature": 0.2,
+  "base_url": "http://localhost:11434",
+  "steps": [],
+  "created_at": "2026-05-08 05:42:19",
+  "updated_at": "2026-05-08T08:26:49+00:00",
+  "owner_id": null
+}
